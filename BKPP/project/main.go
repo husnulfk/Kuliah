@@ -86,7 +86,6 @@ func main() {
 		}
 	}
 
-	fmt.Println("\nRingkasan:")
 	fmt.Printf("Total Pull: %d \n", totalPull)
 	fmt.Printf("Sisa Primogem: %d\n", primogem)
 	if punyaYae {
